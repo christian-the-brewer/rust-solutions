@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="CargoProjects">
+    <cargoProject FILE="$PROJECT_DIR$/echor/Cargo.toml">
+      <package file="$PROJECT_DIR$/echor">
+        <feature name="default" enabled="true" />
+      </package>
+    </cargoProject>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="468198f0-9172-4688-b294-e4a94f5a7517" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../ch01/hello/Cargo.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../ch01/hello/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/target/debug/.fingerprint/hello-8e18fd6168416f04/output-test-integration-test-cli" beforeDir="false" afterPath="$PROJECT_DIR$/../ch01/hello/target/debug/.fingerprint/hello-8e18fd6168416f04/output-test-integration-test-cli" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/target/debug/hello" beforeDir="false" afterPath="$PROJECT_DIR$/../ch01/hello/target/debug/hello" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/target/debug/incremental/cli-07hn8q0yg86k6/s-hgtguuub9t-06ugr4i-working/dep-graph.part.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/target/debug/incremental/cli-07hn8q0yg86k6/s-hgtguuub9t-06ugr4i.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/target/debug/true" beforeDir="false" afterPath="$PROJECT_DIR$/../ch01/hello/target/debug/true" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ch01/hello/tests/cli.rs" beforeDir="false" afterPath="$PROJECT_DIR$/../ch01/hello/tests/cli.rs" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="KaQRzJkL" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3BIvNZRs54DTWi1o9Gm0G9FesJK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.rust.reset.selective.auto.import": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/home/christian/coding/rust/learn/rust-solutions/ch02",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
+    "org.rust.first.attach.projects": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Cargo.Run echor">
+    <configuration name="Run echor" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="buildProfileId" value="dev" />
+      <option name="command" value="run --package echor --bin echor" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$/echor" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test echor" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
+      <option name="command" value="test --workspace" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$/echor" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="RustProjectSettings">
+    <option name="toolchainHomeDirectory" value="$USER_HOME$/.cargo/bin" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="468198f0-9172-4688-b294-e4a94f5a7517" name="Changes" comment="" />
+      <created>1774189360630</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774189360630</updated>
+      <workItem from="1774189364039" duration="114000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
